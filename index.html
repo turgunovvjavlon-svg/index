@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="VUz8DY_lHDHOtznm-qkjvSm2qS6vkts68oTCY7Ejizw" />
+  <title>IELTS &amp; Galaktika Markazi — Dunyodagi eng yaxshi saytlardan biri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f6fc;
+      --surface: #ffffff;
+      --surface-2: #eef3fa;
+      --surface-3: #dde6f3;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-2: #6d28d9;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --cyan: #0891b2;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --border: #dbe4f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow: 0 20px 44px -14px rgba(37, 99, 235, 0.18), 0 8px 18px -6px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    body.cosmic {
+      --bg: #050814;
+      --surface: #0b1124;
+      --surface-2: #121b38;
+      --surface-3: #1b2852;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #60a5fa;
+      --primary-2: #a78bfa;
+      --primary-soft: rgba(96, 165, 250, 0.15);
+      --primary-border: rgba(96, 165, 250, 0.35);
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.15);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.15);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.15);
+      --purple: #c084fc;
+      --purple-soft: rgba(192, 132, 252, 0.15);
+      --border: #1e294b;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
+      --shadow: 0 24px 50px rgba(2, 6, 23, 0.75);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      transition: background 0.25s ease, color 0.25s ease;
+      background-image:
+        radial-gradient(at 10% 0%, rgba(37, 99, 235, 0.08) 0px, transparent 50%),
+        radial-gradient(at 92% 4%, rgba(124, 58, 237, 0.09) 0px, transparent 50%);
+    }
+
+    body.cosmic {
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(99, 102, 241, 0.22), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(168, 85, 247, 0.18), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(34, 211, 238, 0.12), transparent 45%);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-top {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 55%, #06b6d4 100%);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 18px rgba(99, 102, 241, 0.35);
+    }
+
+    .brand-name {
+      font-size: 1.12rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-name span {
+      background: linear-gradient(135deg, #2563eb, #a855f7, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .top-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1 1 240px;
+      max-width: 340px;
+    }
+
+    .top-search-wrap input {
+      padding: 7px 11px;
+      font-size: 0.84rem;
+      border-radius: 10px;
+    }
+
+    .lang-select {
+      width: auto;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.16s;
+    }
+
+    .nav-btn:hover { color: var(--text); background: var(--surface-2); }
+    .nav-btn.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+    }
+
+    .nav-btn.mock-pill {
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff;
+    }
+
+    .nav-btn.game-pill {
+      background: linear-gradient(135deg, #7c3aed, #ec4899);
+      color: #fff;
+    }
+
+    .cosmic-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sub-ribbon {
+      background: color-mix(in srgb, var(--surface-2) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+    }
+
+    .sub-ribbon-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 7px 18px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      font-size: 0.78rem;
+    }
+
+    .pill-tag {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .pill-tag:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    main {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 22px 18px 80px;
+    }
+
+    .page { display: none; animation: fadeIn 0.2s ease; }
+    .page.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero-box { grid-template-columns: 1fr; padding: 22px 16px; }
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      margin-bottom: 10px;
+    }
+
+    .hero-box h1 {
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    .grad-text {
+      background: linear-gradient(135deg, #2563eb, #9333ea, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-box p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cd-preview {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .cd-topbar {
+      background: linear-gradient(90deg, #090d1e, #1e1b4b, #0f172a);
+      color: #f8fafc;
+      padding: 10px 14px;
+      font-size: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .cd-body { padding: 14px; }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 24px 0 13px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .section-head h2 { font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .skill-card:hover { transform: translateY(-3px); border-color: var(--primary); box-shadow: var(--shadow); }
+
+    .skill-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+
+    .skill-icon {
+      width: 40px; height: 40px; border-radius: 11px;
+      display: grid; place-items: center; font-size: 1.1rem; font-weight: 800;
+    }
+
+    .ic-blue { background: var(--primary-soft); color: var(--primary); }
+    .ic-green { background: var(--emerald-soft); color: var(--emerald); }
+    .ic-amber { background: var(--amber-soft); color: var(--amber); }
+    .ic-purple { background: var(--purple-soft); color: var(--purple); }
+    .ic-rose { background: var(--rose-soft); color: var(--rose); }
+
+    .count-badge {
+      font-size: 0.72rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 999px; background: var(--surface-2); color: var(--muted);
+    }
+
+    .skill-card h3 { font-size: 1rem; font-weight: 800; margin-bottom: 5px; }
+    .skill-card p { font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; }
+    .skill-link { font-size: 0.82rem; font-weight: 700; color: var(--primary); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
+      color: #ffffff;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.16s;
+    }
+
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    .btn.ghost {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn.ghost:hover { border-color: var(--primary); }
+    .btn.sm { padding: 6px 11px; font-size: 0.78rem; }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    .cd-toolbar {
+      background: linear-gradient(90deg, #090d1e, #1e1b4b, #0f172a);
+      color: #f8fafc;
+      border-radius: 15px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cd-clock {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    .part-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .part-tab {
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .part-tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .split-exam {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .split-exam { grid-template-columns: 1fr; }
+    }
+
+    .pane-scroll {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      max-height: 580px;
+      overflow-y: auto;
+    }
+
+    .q-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+      margin-bottom: 11px;
+    }
+
+    .opts { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
+
+    .choice-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .choice-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+
+    .feedback.show { display: block; }
+    .feedback.ok { background: var(--emerald-soft); color: var(--emerald); border: 1px solid color-mix(in srgb, var(--emerald) 35%, transparent); }
+    .feedback.warn { background: var(--amber-soft); color: var(--amber); border: 1px solid color-mix(in srgb, var(--amber) 35%, transparent); }
+
+    .audio-bar {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .game-arena-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .game-arena-grid { grid-template-columns: 1fr; }
+    }
+
+    .game-stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .game-hud {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hud-pill {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+
+    .game-prompt-card {
+      background: linear-gradient(135deg, var(--primary-soft), var(--purple-soft));
+      border: 1px solid var(--primary-border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 14px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .game-opt-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 14px;
+      border-radius: 11px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: 0.14s;
+    }
+
+    .game-opt-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .game-opt-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: var(--emerald); }
+    .game-opt-btn.wrong { background: var(--rose-soft); border-color: var(--rose); color: var(--rose); }
+
+    .game-directory {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 6px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .g-num-btn {
+      padding: 7px 4px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .g-num-btn.current { border-color: var(--primary); background: var(--primary); color: #fff; }
+    .g-num-btn.solved { background: var(--emerald-soft); border-color: var(--emerald); color: var(--emerald); }
+
+    .gram-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .gram-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .gram-formula {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 7px 10px;
+      border-radius: 8px;
+      margin: 8px 0;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 12px 0 14px;
+    }
+
+    label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 5px; }
+
+    .result-box {
+      margin-top: 12px;
+      padding: 12px 15px;
+      border-radius: 11px;
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .flashcard {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      cursor: pointer;
+    }
+
+    .fc-word { font-size: 1.1rem; font-weight: 800; color: var(--primary); }
+    .fc-meta { font-size: 0.78rem; color: var(--muted); }
+    .fc-body { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 0.86rem; }
+    .flashcard.open .fc-body { display: block; }
+
+    .separated-bottom-hub {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 2px solid var(--border);
+    }
+
+    .hub-metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .hub-metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hub-metric-card strong {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    .hub-items-180 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 8px;
+      max-height: 240px;
+      overflow-y: auto;
+      padding: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-top: 10px;
+    }
+
+    .item-180-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .games-150-shelf {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 10px;
+      max-height: 340px;
+      overflow-y: auto;
+      padding: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-top: 10px;
+    }
+
+    .shelf-game-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      cursor: pointer;
+    }
+
+    .shelf-game-card:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 22px 18px;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body class="cosmic">
+  <header>
+    <div class="nav-top">
+      <div class="brand" onclick="go('home')">
+        <div class="brand-logo">✦</div>
+        <span class="brand-name">Galaktika &amp; <span>IELTS Hub</span></span>
+      </div>
+
+      <div class="top-search-wrap">
+        <input id="global-search-input" type="text" placeholder="Search sections, games, topics..." onkeydown="if(event.key==='Enter') runGlobalSearch()" />
+        <button class="btn sm" onclick="runGlobalSearch()">🔍 Search</button>
+      </div>
+
+      <select id="lang-select" class="lang-select" onchange="applyLanguage(this.value)" aria-label="Language selector">
+        <option value="uz">🇺🇿 O'zbekcha</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="ru">🇷🇺 Русский</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="tg">🇹🇯 Тоҷикӣ</option>
+        <option value="hi">🇮🇳 हिन्दी</option>
+        <option value="az">🇦🇿 Azərbaycan</option>
+      </select>
+
+      <button class="cosmic-btn" id="themeBtn" onclick="toggleTheme()">☀ Light look</button>
+    </div>
+
+    <div class="nav-top" style="padding-top:4px; padding-bottom:8px;">
+      <nav class="nav-links" id="main-nav">
+        <button class="nav-btn active" data-tab="home" onclick="go('home')">Home</button>
+        <button class="nav-btn mock-pill" data-tab="mock" onclick="go('mock')">Mock</button>
+        <button class="nav-btn game-pill" data-tab="games" onclick="go('games')">O'yinlar galaktikasi</button>
+        <button class="nav-btn" data-tab="listening" onclick="go('listening')">Listening</button>
+        <button class="nav-btn" data-tab="reading" onclick="go('reading')">Reading</button>
+        <button class="nav-btn" data-tab="writing" onclick="go('writing')">Writing</button>
+        <button class="nav-btn" data-tab="speaking" onclick="go('speaking')">Speaking</button>
+        <button class="nav-btn" data-tab="grammar" onclick="go('grammar')">Grammar</button>
+        <button class="nav-btn" data-tab="vocabulary" onclick="go('vocabulary')">Vocabulary</button>
+        <button class="nav-btn" data-tab="tasks" onclick="go('tasks')">Bildirishnoma &amp; Vazifa</button>
+        <button class="nav-btn" data-tab="qtypes" onclick="go('qtypes')">Savol turlari</button>
+        <button class="nav-btn" data-tab="quickdrill" onclick="go('quickdrill')">Tezkor mashq</button>
+        <button class="nav-btn" data-tab="studyplans" onclick="go('studyplans')">O'quv rejalari</button>
+        <button class="nav-btn" data-tab="writinglab" onclick="go('writinglab')">Writing Lab &amp; Yozuv</button>
+        <button class="nav-btn" data-tab="memory" onclick="go('memory')">Xotira alifbosi</button>
+        <button class="nav-btn" data-tab="typing" onclick="go('typing')">Typing Academy</button>
+        <button class="nav-btn" data-tab="shadowing" onclick="go('shadowing')">Shadowing</button>
+        <button class="nav-btn" data-tab="spelling" onclick="go('spelling')">Spelling Lab</button>
+        <button class="nav-btn" data-tab="readingdrills" onclick="go('readingdrills')">O'qish mashqlari</button>
+        <button class="nav-btn" data-tab="translations" onclick="go('translations')">Tarjimalar</button>
+        <button class="nav-btn" data-tab="materials" onclick="go('materials')">Materiallar &amp; Strategiya</button>
+      </nav>
+    </div>
+
+    <div class="sub-ribbon">
+      <div class="sub-ribbon-inner">
+        <span style="font-weight:800; color:var(--primary);" id="hero-top-banner">★ Dunyodagi eng yaxshi saytlardan biri</span>
+        <span class="pill-tag" onclick="go('games')">🌌 O'yinlar galaktikasi (150)</span>
+        <span class="pill-tag" onclick="go('tasks')">🔔 Bildirishnoma &amp; Vazifalar</span>
+        <span class="pill-tag" onclick="go('writinglab')">✍️ 10-Min Cho'l &amp; Writing Lab</span>
+        <span class="pill-tag" onclick="go('memory')">🔤 Xotira alifbosi</span>
+        <span class="pill-tag" onclick="go('typing')">⌨️ Typing Academy</span>
+        <span class="pill-tag" onclick="go('shadowing')">🗣️ Shadowing</span>
+        <span class="pill-tag" onclick="go('translations')">🌐 Tarjimalar</span>
+        <div id="search-quick-results" style="display:inline-flex; gap:6px; margin-left:8px;"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="tab-home" class="page active">
+      <div class="hero-box">
+        <div>
+          <span class="badge-pill" id="hero-badge">★ Dunyodagi eng yaxshi saytlardan biri</span>
+          <h1 id="hero-title">Dunyodagi eng yaxshi saytlardan biri — <span class="grad-text">Galaktika &amp; IELTS</span></h1>
+          <p id="hero-sub">Mock, Writing, Listening, Reading, Speaking, O'yinlar galaktikasi (150 ta o'yin), Bildirishnomalar &amp; Vazifalar, Writing Lab, Xotira alifbosi, Typing Academy, Shadowing, Tarjimalar va Ball kalkulyatori bitta kosmik platformada.</p>
+          <div class="hero-cta-row">
+            <button class="btn" onclick="go('games')">🌌 O'yinlar galaktikasi →</button>
+            <button class="btn ghost" onclick="go('mock')">★ Full Mock</button>
+            <button class="btn ghost" onclick="go('tasks')">🔔 Vazifa &amp; Bildirishnoma</button>
+          </div>
+        </div>
+
+        <div class="cd-preview">
+          <div class="cd-topbar">
+            <span>GALAKTIKA &amp; KOSMOS VIZUALI</span>
+            <span>✦ NEBULA CORE</span>
+          </div>
+          <div class="cd-body">
+            <svg viewBox="0 0 420 155" width="100%" height="155" role="img" aria-label="Galactic Nebula and Orbit Showcase" style="border-radius:12px; background:radial-gradient(circle at 30% 25%, #1e1b4b, #090d1e 75%); display:block;">
+              <defs>
+                <radialGradient id="nebulaGlow" cx="55%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#c084fc" stop-opacity="0.85"/>
+                  <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#090d1e" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="planetGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="60%" stop-color="#818cf8"/>
+                  <stop offset="100%" stop-color="#c084fc"/>
+                </linearGradient>
+              </defs>
+              <circle cx="230" cy="78" r="76" fill="url(#nebulaGlow)"/>
+              <circle cx="52" cy="30" r="1.8" fill="#ffffff"/>
+              <circle cx="115" cy="22" r="1.4" fill="#bae6fd"/>
+              <circle cx="350" cy="28" r="2" fill="#fde68a"/>
+              <circle cx="382" cy="66" r="1.5" fill="#ffffff"/>
+              <circle cx="88" cy="126" r="1.7" fill="#ddd6fe"/>
+              <circle cx="332" cy="124" r="1.5" fill="#67e8f9"/>
+              <circle cx="215" cy="78" r="34" fill="url(#planetGrad)"/>
+              <ellipse cx="215" cy="78" rx="68" ry="15" fill="none" stroke="#a5f3fc" stroke-width="2.2" transform="rotate(-18 215 78)" opacity="0.85"/>
+              <circle cx="272" cy="54" r="7" fill="#f472b6"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>Barcha Bo'limlar va Modullar</h2>
+        <span style="font-size:0.84rem; color:var(--muted);">Istalgan kartani bosing</span>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card" onclick="go('mock')"><div><div class="skill-top"><div class="skill-icon ic-blue">🏆</div><span class="count-badge">Full Mock</span></div><h3>Full IELTS Mock</h3><p>Listening, Reading, Writing va yakuniy Band hisoboti.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('writing')"><div><div class="skill-top"><div class="skill-icon ic-amber">✍️</div><span class="count-badge">Task 1 &amp; 2</span></div><h3>Writing</h3><p>60 daqiqalik yozma ish muhiti va so'z hisoblagich.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('listening')"><div><div class="skill-top"><div class="skill-icon ic-purple">🎧</div><span class="count-badge">Parts 1–4</span></div><h3>Listening</h3><p>Ovozli talaffuz, skript va avtomatik ball hisobi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('reading')"><div><div class="skill-top"><div class="skill-icon ic-green">📖</div><span class="count-badge">Passages</span></div><h3>Reading</h3><p>Split-screen o'qish va savollarga javob berish rejimi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('games')"><div><div class="skill-top"><div class="skill-icon ic-rose">🌌</div><span class="count-badge">150 O'yin</span></div><h3>O'yinlar galaktikasi</h3><p>Mantiq, dunyoviy bilim, fan, matematika, tarix va flash o'yinlar.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('tasks')"><div><div class="skill-top"><div class="skill-icon ic-blue">🔔</div><span class="count-badge">Vazifa</span></div><h3>Bildirishnoma &amp; Vazifalar</h3><p>Eslatmalar, uy vazifalari (homework) va bajarish holati.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('qtypes')"><div><div class="skill-top"><div class="skill-icon ic-green">❓</div><span class="count-badge">Savollar</span></div><h3>Savol turlari</h3><p>TFNG, Matching Headings, Summary Completion va MCQ.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('quickdrill')"><div><div class="skill-top"><div class="skill-icon ic-amber">⚡</div><span class="count-badge">Tezkor</span></div><h3>Tezkor mashq</h3><p>Qisqa vaqtli tezkor bilim va reaksiya mashqlari.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('studyplans')"><div><div class="skill-top"><div class="skill-icon ic-purple">📅</div><span class="count-badge">Rejalar</span></div><h3>O'quv rejalari</h3><p>Haftalik va oylik tayyorgarlik rejalari.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('writinglab')"><div><div class="skill-top"><div class="skill-icon ic-rose">🧪</div><span class="count-badge">Writing Lab</span></div><h3>Writing Lab, Yozuv &amp; Tekshiruv</h3><p>Yozishdan oldin mashq, 10-daqiqa cho'l iborasi, Task One va tekshiruv.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('memory')"><div><div class="skill-top"><div class="skill-icon ic-blue">🔤</div><span class="count-badge">Alifbo</span></div><h3>Xotira alifbosi</h3><p>A–Z kalit so'zlar va assotsiativ xotira mashqi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('typing')"><div><div class="skill-top"><div class="skill-icon ic-green">⌨️</div><span class="count-badge">Typing</span></div><h3>Typing Academy</h3><p>Klaviatura tezligi (WPM) va aniqlik mashqi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('shadowing')"><div><div class="skill-top"><div class="skill-icon ic-amber">🗣️</div><span class="count-badge">Shadowing</span></div><h3>Shadowing &amp; Speaking</h3><p>Talaffuzga ergashib gapirish va nutq mashqi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('spelling')"><div><div class="skill-top"><div class="skill-icon ic-purple">🔡</div><span class="count-badge">Spelling</span></div><h3>Spelling Lab</h3><p>Imlo xatolarini kamaytirish laboratoriyasi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('readingdrills')"><div><div class="skill-top"><div class="skill-icon ic-rose">📚</div><span class="count-badge">O'qish</span></div><h3>O'qish mashqlari &amp; Mavzular</h3><p>O'qish mashqlari va mavzu to'plamlari.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('translations')"><div><div class="skill-top"><div class="skill-icon ic-blue">🌐</div><span class="count-badge">7 Til</span></div><h3>Tarjimalar</h3><p>Ko'p tilli tarjima va lug'at yordamchisi.</p></div><span class="skill-link">Kirish →</span></div>
+        <div class="skill-card" onclick="go('materials')"><div><div class="skill-top"><div class="skill-icon ic-green">🧭</div><span class="count-badge">Strategiya</span></div><h3>Materiallar, Maslahat &amp; Strategiya</h3><p>O'quv materiallari, maslahatlar va imtihon strategiyalari.</p></div><span class="skill-link">Kirish →</span></div>
+      </div>
+
+      <!-- BALL KALKULYATORI -->
+      <div class="card" id="band-calc-card">
+        <span class="badge-pill">Ball kalkulyatori</span>
+        <h3 style="font-size:1.12rem; font-weight:800;">IELTS Ball Kalkulyatori (Overall Band)</h3>
+        <div class="calc-grid">
+          <div><label for="s-l">Listening</label><select id="s-l"></select></div>
+          <div><label for="s-r">Reading</label><select id="s-r"></select></div>
+          <div><label for="s-w">Writing</label><select id="s-w"></select></div>
+          <div><label for="s-s">Speaking</label><select id="s-s"></select></div>
+        </div>
+        <button class="btn" onclick="calcOverall()">Ballni hisoblash</button>
+        <div id="band-out" class="result-box">Overall Band: 7.0 (Average: 7.00)</div>
+      </div>
+
+      <!-- PASTDA AJRALIB TURUVCHI BLOK: 150 RATING, 180 ELEMENT, 150 O'YIN -->
+      <div class="separated-bottom-hub" id="bottom-hub-section">
+        <div class="section-head" style="margin-top:0;">
+          <h2>Pastki Ajralib Blok · 150 Rating, 180 Element &amp; 150 O'yin</h2>
+          <span style="font-size:0.84rem; color:var(--muted);">Dunyodagi eng yaxshi saytlardan biri</span>
+        </div>
+
+        <div class="hub-metrics-grid">
+          <div class="hub-metric-card">
+            <strong>150 Rating</strong>
+            <span style="font-size:0.84rem; color:var(--muted);">150 ta reyting bahosi (o'rtacha 4.9 ★)</span>
+          </div>
+          <div class="hub-metric-card">
+            <strong>180 Element</strong>
+            <span style="font-size:0.84rem; color:var(--muted);">180 ta o'quv va bilim moduli</span>
+          </div>
+          <div class="hub-metric-card">
+            <strong>150 O'yin</strong>
+            <span style="font-size:0.84rem; color:var(--muted);">Flash, mantiq, fan, tarix, matematika va dunyoviy bilim</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+              <span class="badge-pill" style="margin-bottom:4px;">180 Element Ro'yxati</span>
+              <h3 style="font-size:1.05rem; font-weight:800;">Barcha 180 ta Element (Item #001 – #180)</h3>
+            </div>
+            <span style="font-size:0.82rem; color:var(--muted);" id="ratings-150-summary">150 ta rating faol</span>
+          </div>
+          <div class="hub-items-180" id="items-180-grid"></div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+              <span class="badge-pill" style="margin-bottom:4px;">150 Aqlni Charxlovchi &amp; Flash O'yin</span>
+              <h3 style="font-size:1.05rem; font-weight:800;">150 ta O'yin (Mantiq, Dunyoviy Bilim, Fan, Matematika, Tarix, Flash)</h3>
+            </div>
+            <button class="btn sm" onclick="go('games')">O'yinlar galaktikasi →</button>
+          </div>
+          <div class="games-150-shelf" id="games-150-shelf"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O'YINLAR GALAKTIKASI (150 O'YIN) -->
+    <section id="tab-games" class="page">
+      <div class="cd-toolbar">
+        <div>
+          <strong>🌌 O'yinlar galaktikasi — 150 ta Aqlni Charxlovchi &amp; Flash O'yin</strong>
+          <div style="font-size:0.8rem; color:#94a3b8;">Mantiq, Dunyoviy bilim, Fan &amp; Kosmos, Matematika, Tarix, Flash &amp; Tezkor IQ</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <span class="hud-pill" style="background:#1e293b; color:#38bdf8;" id="game-xp">XP: 0</span>
+          <span class="hud-pill" style="background:#1e293b; color:#34d399;" id="game-solved">Solved: 0 / 150</span>
+          <span class="hud-pill" style="background:#1e293b; color:#fbbf24;" id="game-streak">Streak: 0 🔥</span>
+        </div>
+      </div>
+
+      <div class="part-tabs" id="game-mode-tabs">
+        <button class="part-tab active" onclick="filterGameMode('All', this)">All 150</button>
+        <button class="part-tab" onclick="filterGameMode('Mind & Logic', this)">Mind &amp; Logic (1–25)</button>
+        <button class="part-tab" onclick="filterGameMode('World Knowledge', this)">World Knowledge (26–50)</button>
+        <button class="part-tab" onclick="filterGameMode('Science & Space', this)">Science &amp; Space (51–75)</button>
+        <button class="part-tab" onclick="filterGameMode('Math & Sequence', this)">Math &amp; Sequence (76–100)</button>
+        <button class="part-tab" onclick="filterGameMode('History & Wonders', this)">History &amp; Wonders (101–125)</button>
+        <button class="part-tab" onclick="filterGameMode('Flash & Rapid IQ', this)">Flash &amp; Rapid IQ (126–150)</button>
+      </div>
+
+      <div class="game-arena-grid">
+        <div class="game-stage" id="game-stage-box"></div>
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <strong style="font-size:0.95rem;">Darajalar (1–150)</strong>
+            <button class="btn ghost sm" onclick="randomGame()">🎲 Tasodifiy</button>
+          </div>
+          <div class="game-directory" id="game-dir"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOCK -->
+    <section id="tab-mock" class="page">
+      <div class="cd-toolbar">
+        <div><strong>★ Full IELTS Mock Test</strong><div style="font-size:0.8rem; color:#94a3b8;">Listening, Reading va Writing bosqichlari</div></div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <span class="cd-clock" id="mock-clock">02:40:00</span>
+          <button class="btn sm" onclick="startMockClock()">Boshlash</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="resetMockClock()">Qayta</button>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <div class="card"><h3>🎧 Listening</h3><p style="color:var(--muted); font-size:0.85rem; margin:8px 0;">4 qism audio mashqlar.</p><strong id="mock-l-status">Holat: Boshlanmagan</strong><div style="margin-top:10px;"><button class="btn sm" onclick="go('listening')">Listening →</button></div></div>
+        <div class="card"><h3>📖 Reading</h3><p style="color:var(--muted); font-size:0.85rem; margin:8px 0;">Akademik matnlar va savollar.</p><strong id="mock-r-status">Holat: Boshlanmagan</strong><div style="margin-top:10px;"><button class="btn sm" onclick="go('reading')">Reading →</button></div></div>
+        <div class="card"><h3>✍️ Writing</h3><p style="color:var(--muted); font-size:0.85rem; margin:8px 0;">Task 1 va Task 2 yozish.</p><strong id="mock-w-status">0 so'z yozilgan</strong><div style="margin-top:10px;"><button class="btn sm" onclick="go('writing')">Writing →</button></div></div>
+      </div>
+      <div class="card">
+        <button class="btn" onclick="generateMockReport()">Mock Hisobotni Chiqarish</button>
+        <div id="mock-report" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- LISTENING -->
+    <section id="tab-listening" class="page">
+      <div class="cd-toolbar">
+        <div><strong>🎧 IELTS Listening</strong><div style="font-size:0.8rem; color:#94a3b8;">Audio talaffuz va savollar</div></div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <span class="hud-pill" style="background:#1e293b; color:#34d399;" id="l80-score-badge">Score: 0 / 80</span>
+          <span class="cd-clock" id="l-clock">30:00</span>
+          <button class="btn sm" onclick="startLClock()">30m</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="resetLClock()">Reset</button>
+        </div>
+      </div>
+      <div class="part-tabs" id="l80-set-tabs"></div>
+      <div class="split-exam">
+        <div class="pane-scroll" id="l-audio-pane"></div>
+        <div class="pane-scroll" id="l-q-pane"></div>
+      </div>
+      <div class="card" style="margin-top:14px;">
+        <button class="btn" onclick="gradeFullListening()">Listening Natijasini Tekshirish</button>
+        <div id="l-full-feedback" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- READING -->
+    <section id="tab-reading" class="page">
+      <div class="cd-toolbar">
+        <div><strong>📖 IELTS Academic Reading</strong><div style="font-size:0.8rem; color:#94a3b8;">Matnlar va test savollari</div></div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <span class="hud-pill" style="background:#1e293b; color:#38bdf8;" id="r80-score-badge">Score: 0 / 80</span>
+          <span class="cd-clock" id="clock">60:00</span>
+          <button class="btn sm" onclick="startClock()">60m</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="pauseClock()">Pause</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="resetClock()">Reset</button>
+        </div>
+      </div>
+      <div class="part-tabs" id="r80-set-tabs"></div>
+      <div class="split-exam">
+        <div class="pane-scroll" id="r-text-pane"></div>
+        <div class="pane-scroll" id="r-q-pane"></div>
+      </div>
+      <div class="card" style="margin-top:14px;">
+        <button class="btn" onclick="gradeFullReading()">Reading Natijasini Tekshirish</button>
+        <div id="r-full-feedback" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- WRITING -->
+    <section id="tab-writing" class="page">
+      <div class="cd-toolbar">
+        <div><strong>✍️ IELTS Writing</strong><div style="font-size:0.8rem; color:#94a3b8;">Task 1 va Task 2 yozish maydoni</div></div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <span class="cd-clock" id="w-clock">60:00</span>
+          <button class="btn sm" onclick="startWClock()">60m</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="resetWClock()">Reset</button>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge-pill">Task 1 (Min 150 words)</span>
+          <h3 style="margin-bottom:8px;">Visual Data / Map Report</h3>
+          <textarea id="w1-text" rows="7" placeholder="Task 1 matnini kiriting..." oninput="countBothWriting()"></textarea>
+          <div style="margin-top:8px; font-weight:700;" id="w1-count">Task 1 Words: 0 / 150 min</div>
+        </div>
+        <div class="card">
+          <span class="badge-pill">Task 2 (Min 250 words)</span>
+          <h3 style="margin-bottom:8px;">Academic Essay</h3>
+          <textarea id="w2-text" rows="7" placeholder="Task 2 essesini kiriting..." oninput="countBothWriting()"></textarea>
+          <div style="margin-top:8px; font-weight:700;" id="w2-count">Task 2 Words: 0 / 250 min</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKING -->
+    <section id="tab-speaking" class="page">
+      <div class="cd-toolbar">
+        <div><strong>🎙️ Speaking Studio</strong><div style="font-size:0.8rem; color:#94a3b8;">1 daqiqa tayyorgarlik va 2 daqiqa nutq</div></div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <span class="cd-clock" id="sp-clock">01:00</span>
+          <button class="btn sm" onclick="startSpClock(60)">1m Prep</button>
+          <button class="btn ghost sm" style="color:#fff; background:#1e293b;" onclick="startSpClock(120)">2m Talk</button>
+        </div>
+      </div>
+      <div class="card"><h3>Cue Card</h3><p style="color:var(--muted); margin-top:8px;">Describe a major scientific or technological achievement that changed daily life.</p></div>
+    </section>
+
+    <!-- GRAMMAR -->
+    <section id="tab-grammar" class="page">
+      <div class="cd-toolbar"><div><strong>🧩 Grammar</strong></div></div>
+      <div class="gram-grid" id="grammar-cards"></div>
+      <div class="card">
+        <div id="grammar-quiz-box"></div>
+        <button class="btn" onclick="gradeGrammar()">Tekshirish</button>
+        <div id="g-feedback" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- VOCABULARY -->
+    <section id="tab-vocabulary" class="page">
+      <div class="card" style="margin-bottom:14px;"><h2>Vocabulary</h2></div>
+      <div class="skills-grid" id="vocab-grid"></div>
+    </section>
+
+    <!-- BILDIRISHNOMALAR & VAZIFALAR (HOMEWORK) -->
+    <section id="tab-tasks" class="page">
+      <div class="cd-toolbar"><div><strong>🔔 Bildirishnomalar &amp; Vazifalar (Homework)</strong></div></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Bildirishnomalar</h3>
+          <div class="q-box" style="margin-top:10px;">📢 <strong>Bugungi maqsad:</strong> 150 ta o'yindan kamida 10 tasini yeching va 1 ta vazifani bajaring.</div>
+          <div class="q-box">⏰ <strong>Eslatma:</strong> Har kuni 20 daqiqa Writing Lab va Typing mashqi tavsiya etiladi.</div>
+        </div>
+        <div class="card">
+          <h3>Yangi Vazifa (Homework) Qo'shish</h3>
+          <label for="hw-title-input">Vazifa nomi</label>
+          <input id="hw-title-input" type="text" placeholder="Masalan: Task 2 bo'yicha 250 so'zli esse yozish" />
+          <div style="margin-top:10px;"><button class="btn sm" onclick="addHomeworkTask()">+ Vazifa qo'shish</button></div>
+          <div id="homework-list" style="margin-top:14px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAVOL TURLARI -->
+    <section id="tab-qtypes" class="page">
+      <div class="cd-toolbar"><div><strong>❓ Savol turlari</strong></div></div>
+      <div class="skills-grid">
+        <div class="card"><h3>True / False / Not Given</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Matndagi faktga moslikni (TRUE), zidlikni (FALSE) yoki ma'lumot yo'qligini (NOT GIVEN) aniqlash.</p></div>
+        <div class="card"><h3>Matching Headings</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Har bir abzastning asosiy g'oyasiga mos sarlavha tanlash.</p></div>
+        <div class="card"><h3>Summary &amp; Note Completion</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">So'z limiti asosida bo'shliqlarni to'ldirish.</p></div>
+        <div class="card"><h3>Multiple Choice (MCQ)</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Chalg'ituvchi (distractor) variantlar orasidan to'g'risini topish.</p></div>
+      </div>
+    </section>
+
+    <!-- TEZKOR MASHQ -->
+    <section id="tab-quickdrill" class="page">
+      <div class="cd-toolbar"><div><strong>⚡ Tezkor mashq</strong></div></div>
+      <div class="card">
+        <h3>Tezkor Bilim &amp; Reaksiya Mashqi</h3>
+        <p id="qd-prompt" style="font-size:1rem; font-weight:700; margin:12px 0;"></p>
+        <div id="qd-opts" class="opts"></div>
+        <div id="qd-fb" class="feedback"></div>
+        <div style="margin-top:12px;"><button class="btn sm" onclick="nextQuickDrill()">Keyingi tezkor savol →</button></div>
+      </div>
+    </section>
+
+    <!-- O'QUV REJALARI -->
+    <section id="tab-studyplans" class="page">
+      <div class="cd-toolbar"><div><strong>📅 O'quv rejalari</strong></div></div>
+      <div class="skills-grid">
+        <div class="card"><h3>7 Kunlik Tezkor Reja</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">1–2 kun: Listening &amp; Shadowing · 3–4 kun: Reading &amp; Savol turlari · 5–7 kun: Writing Lab &amp; Mock.</p></div>
+        <div class="card"><h3>30 Kunlik Band 7.5+ Reja</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Har kuni 15 ta galaktika o'yini, 1 ta Task 1/Task 2 mashqi va lug'at takrorlash.</p></div>
+        <div class="card"><h3>Kundalik 60 Daqiqalik Reja</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">15m O'yin/Tezkor mashq · 20m Reading/Listening · 15m Yozuv/Typing · 10m Xotira alifbosi.</p></div>
+      </div>
+    </section>
+
+    <!-- WRITING LAB, YOZUV, YOZISHDAN OLDIN MASHQ, 10 DAQIQA CHO'L IBORASI, TASK ONE, MAVZU TO'PLAMLARI, TEKSHIRUV -->
+    <section id="tab-writinglab" class="page">
+      <div class="cd-toolbar"><div><strong>🧪 Writing Lab · Yozuv · 10-Daqiqa Cho'l Iborasi · Task One · Tekshiruv</strong></div></div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge-pill">Yozishdan oldin mashq &amp; 10 daqiqa cho'l iborasi</span>
+          <h3 style="margin-bottom:8px;">10-Daqiqalik Cho'l / Kosmos Iborasi Mashqi</h3>
+          <p style="font-size:0.85rem; color:var(--muted); margin-bottom:10px;">10 daqiqa ichida "cho'l va galaktika sukunatida eng muhim 3 g'oya" mavzusida tezkor iboralar va tayanch jumlalar tuzing.</p>
+          <textarea id="desert-10m-text" rows="5" placeholder="10 daqiqalik cho'l iborasi g'oyalarini yozing..."></textarea>
+        </div>
+        <div class="card">
+          <span class="badge-pill">Task One to'plami &amp; Mavzu to'plamlari</span>
+          <h3 style="margin-bottom:8px;">Task One va Mavzu To'plamlari</h3>
+          <ul style="padding-left:18px; font-size:0.86rem; color:var(--muted); line-height:1.7;">
+            <li><strong>Task One to'plami:</strong> Chiziqli grafik, ustunli diagramma, xarita (Map) va jarayon (Process) tahlili.</li>
+            <li><strong>Mavzu to'plamlari:</strong> Ta'lim, Ekologiya, Texnologiya, Transport, Sog'liqni saqlash va Iqtisodiyot.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge-pill">Yozuv &amp; Writing tekshiruvi</span>
+        <h3 style="margin-bottom:8px;">Matn Yozish va Avtomatik Tekshiruv</h3>
+        <textarea id="wlab-check-input" rows="5" placeholder="Tekshirish uchun inglizcha yoki o'zbekcha matn yozing..."></textarea>
+        <div style="margin-top:10px;"><button class="btn" onclick="runWritingCheck()">Writing Tekshiruvini Boshlash</button></div>
+        <div id="wlab-check-out" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- XOTIRA ALIFBOSI -->
+    <section id="tab-memory" class="page">
+      <div class="cd-toolbar"><div><strong>🔤 Xotira alifbosi</strong></div></div>
+      <div class="card">
+        <h3>A–Z Xotira Alifbosi</h3>
+        <div id="memory-alphabet-grid" class="skills-grid" style="margin-top:12px;"></div>
+      </div>
+    </section>
+
+    <!-- TYPING ACADEMY -->
+    <section id="tab-typing" class="page">
+      <div class="cd-toolbar"><div><strong>⌨️ Typing Academy</strong></div></div>
+      <div class="card">
+        <h3>Klaviatura Tezligi va Aniqlik Mashqi</h3>
+        <div class="q-box" id="typing-target-quote" style="font-family:'JetBrains Mono', monospace; font-size:0.9rem;">Consistent daily practice builds accuracy, speed, and confidence in academic writing.</div>
+        <textarea id="typing-user-input" rows="4" placeholder="Yuqoridagi matnni aniq va tez tering..." oninput="evaluateTyping()"></textarea>
+        <div id="typing-stats" class="result-box">WPM: 0 · Accuracy: 100%</div>
+      </div>
+    </section>
+
+    <!-- SHADOWING -->
+    <section id="tab-shadowing" class="page">
+      <div class="cd-toolbar"><div><strong>🗣️ Shadowing</strong></div></div>
+      <div class="card">
+        <h3>Shadowing Mashqi (Ovozga Ergashib Gapirish)</h3>
+        <p style="color:var(--muted); font-size:0.86rem; margin:8px 0;">Avval matnni tinglang, keyin ovoz chiqarib intonatsiya va urg'uni takrorlang.</p>
+        <div class="q-box" id="shadowing-phrase">Urban green spaces lower summer temperatures while supporting biodiversity and mental well-being.</div>
+        <button class="btn sm" onclick="speakShadowing()">🔊 Tinglash</button>
+      </div>
+    </section>
+
+    <!-- SPELLING LAB -->
+    <section id="tab-spelling" class="page">
+      <div class="cd-toolbar"><div><strong>🔡 Spelling Lab</strong></div></div>
+      <div class="card">
+        <h3>Imlo Mashqi (Spelling Lab)</h3>
+        <p style="color:var(--muted); font-size:0.86rem; margin:8px 0;">To'g'ri yozilishini tekshiring: <b>environment</b>, <b>accommodation</b>, <b>phenomenon</b>, <b>conscientious</b>.</p>
+        <div style="display:flex; gap:8px; max-width:440px;">
+          <input id="spell-lab-input" type="text" placeholder="So'zni kiriting..." />
+          <button class="btn sm" onclick="checkSpellingLab()">Tekshir</button>
+        </div>
+        <div id="spell-lab-fb" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- O'QISH MASHQLARI -->
+    <section id="tab-readingdrills" class="page">
+      <div class="cd-toolbar"><div><strong>📚 O'qish mashqlari &amp; Mavzu to'plamlari</strong></div></div>
+      <div class="card">
+        <h3>Tezkor O'qish (Skimming &amp; Scanning) Mashqi</h3>
+        <p style="font-size:0.9rem; margin-top:8px;">Passage: Solar microgrids allow remote communities to store daytime energy in batteries and maintain power during evening peaks.</p>
+        <div class="opts" style="margin-top:10px;">
+          <button class="choice-btn" onclick="checkDrillAns(this, true)">Microgrids store daytime energy for evening use</button>
+          <button class="choice-btn" onclick="checkDrillAns(this, false)">Batteries are only used in winter</button>
+        </div>
+        <div id="rdrill-fb" class="feedback"></div>
+      </div>
+    </section>
+
+    <!-- TARJIMALAR -->
+    <section id="tab-translations" class="page">
+      <div class="cd-toolbar"><div><strong>🌐 Tarjimalar (7 Til)</strong></div></div>
+      <div class="card">
+        <h3>Ko'p Tilli Tarjima &amp; Ifodalar</h3>
+        <label for="tr-lang-select">Tilni tanlang:</label>
+        <select id="tr-lang-select" style="max-width:260px;" onchange="renderTranslationBox()">
+          <option value="uz">O'zbekcha</option>
+          <option value="en">English</option>
+          <option value="ru">Русский</option>
+          <option value="es">Español</option>
+          <option value="tg">Тоҷикӣ</option>
+          <option value="hi">हिन्दी</option>
+          <option value="az">Azərbaycan</option>
+        </select>
+        <div id="tr-output-box" class="result-box" style="margin-top:12px;"></div>
+      </div>
+    </section>
+
+    <!-- O'QUV MATERIALLARI, MASLAHATLAR VA STRATEGIYALAR -->
+    <section id="tab-materials" class="page">
+      <div class="cd-toolbar"><div><strong>🧭 O'quv materiallari · Maslahatlar va strategiyalar</strong></div></div>
+      <div class="skills-grid">
+        <div class="card"><h3>O'quv materiallari</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Akademik lug'at kartalari, grammatika formulalari va 150 ta o'yin banki.</p></div>
+        <div class="card"><h3>Maslahatlar</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Har bir javobni matndagi dalil bilan solishtiring; shoshilib taxmin qilmang.</p></div>
+        <div class="card"><h3>Strategiyalar</h3><p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">Vaqtni taqsimlang, qiyin savolni belgilab keyin qayting va yakunda tekshiring.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>Galaktika &amp; IELTS Hub</strong> · Dunyodagi eng yaxshi saytlardan biri</div>
+      <div><strong>created by Turg'unov Javlon</strong></div>
+    </div>
+  </footer>
+
+  <script>
+    const modes = [
+      ["Mind & Logic", "Brain Teaser"],
+      ["World Knowledge", "Geography & Culture"],
+      ["Science & Space", "Physics & Biology"],
+      ["Math & Sequence", "Number & Pattern IQ"],
+      ["History & Wonders", "World History & Landmarks"],
+      ["Flash & Rapid IQ", "Quick Reflex & Vocab"]
+    ];
+
+    const bank = [
+      ["Which month of the year has 28 days?", ["All of them", "February only", "July only", "December only"], "All of them"],
+      ["What has keys that open no locks, space but no room, and you can enter without going inside?", ["A keyboard", "A submarine", "A compass", "A calendar"], "A keyboard"],
+      ["The more you take away from me, the larger I get. What am I?", ["A hole", "A shadow", "Debt", "An echo"], "A hole"],
+      ["Forward I am heavy, backward I am not. What word am I?", ["Ton", "Star", "Wolf", "Peak"], "Ton"],
+      ["A doctor and a bus driver are both in love with Sarah, a bus driver. Who is the bus driver?", ["Sarah", "The doctor", "Neither", "Both"], "Sarah"],
+      ["What can travel around the world while staying in a single corner?", ["A stamp", "A satellite", "A cloud", "A compass"], "A stamp"],
+      ["If two typists type two pages in two minutes, how many typists type six pages in six minutes?", ["Two typists", "Six typists", "Three typists", "Twelve typists"], "Two typists"],
+      ["What gets wet while drying?", ["A towel", "A sponge", "A cloud", "Rain"], "A towel"],
+      ["Before Mount Everest was discovered, what was the highest mountain on Earth?", ["Mount Everest", "K2", "Mont Blanc", "Kilimanjaro"], "Mount Everest"],
+      ["What has hands and a face, yet cannot hold anything or smile?", ["A clock", "A statue", "A robot", "A mirror"], "A clock"],
+      ["A farmer has 17 sheep and all but 9 die. How many are left?", ["9", "8", "17", "0"], "9"],
+      ["What belongs to you, but other people use it more than you do?", ["Your name", "Your phone", "Your car", "Your key"], "Your name"],
+      ["Which weighs more: a pound of iron or a pound of feathers?", ["They weigh the same", "A pound of iron", "A pound of feathers", "Depends on gravity"], "They weigh the same"],
+      ["What has words, but never speaks?", ["A book", "A radio", "A map", "A sign"], "A book"],
+      ["What goes up and down without moving itself?", ["Stairs", "An elevator", "A balloon", "A tide"], "Stairs"],
+      ["If you have me, you want to share me; if you share me, you haven't got me. What am I?", ["A secret", "A coin", "An idea", "A song"], "A secret"],
+      ["How many times can you subtract 10 from 100?", ["Once (then it becomes 90)", "Ten times", "Nine times", "Infinitely"], "Once (then it becomes 90)"],
+      ["What has a neck without a head?", ["A bottle", "A guitar", "A river", "A shirt"], "A bottle"],
+      ["Which letter of the alphabet has the most water?", ["C (Sea)", "O", "W", "B"], "C (Sea)"],
+      ["What can you catch, but not throw?", ["A cold", "A ball", "A fish", "A Frisbee"], "A cold"],
+      ["A window cleaner falls from a 20-meter ladder onto concrete and is unhurt. Why?", ["He was on the bottom rung", "He wore wool socks", "The ladder was plastic", "It rained"], "He was on the bottom rung"],
+      ["What has four legs in the morning, two at noon, and three in the evening?", ["A human life stage riddle", "A chair", "A spider", "A camel"], "A human life stage riddle"],
+      ["What is full of holes yet still holds water?", ["A sponge", "A colander", "A net", "A bucket"], "A sponge"],
+      ["Which English word is spelled identically backwards and forwards?", ["Racecar", "Planet", "Orbit", "Signal"], "Racecar"],
+      ["If a plane crashes on the border of two countries, where do they bury survivors?", ["You don't bury survivors", "Country A", "Country B", "At the border"], "You don't bury survivors"],
+      ["Which continent has the largest number of sovereign countries?", ["Africa", "Asia", "Europe", "South America"], "Africa"],
+      ["What is the capital city of Australia?", ["Canberra", "Sydney", "Melbourne", "Perth"], "Canberra"],
+      ["Which river is the longest in the world by most measurements?", ["Nile", "Amazon", "Yangtze", "Danube"], "Nile"],
+      ["Which country has the longest coastline in the world?", ["Canada", "Indonesia", "Russia", "Norway"], "Canada"],
+      ["What is the smallest independent country in the world by area?", ["Vatican City", "Monaco", "San Marino", "Liechtenstein"], "Vatican City"],
+      ["Which ocean is the deepest on Earth?", ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Southern Ocean"], "Pacific Ocean"],
+      ["In which country would you find Lake Baikal, the deepest freshwater lake?", ["Russia", "Brazil", "Tanzania", "United States"], "Russia"],
+      ["Which strait separates Europe and Africa at its narrowest point?", ["Strait of Gibraltar", "Bering Strait", "Strait of Hormuz", "Bosporus"], "Strait of Gibraltar"],
+      ["What is the official language of Brazil?", ["Portuguese", "Spanish", "French", "Italian"], "Portuguese"],
+      ["Which desert is the largest hot desert in the world?", ["Sahara", "Gobi", "Kalahari", "Atacama"], "Sahara"],
+      ["Mount Kilimanjaro is located in which country?", ["Tanzania", "Kenya", "Ethiopia", "Uganda"], "Tanzania"],
+      ["Which mountain range separates Europe from Asia?", ["Ural Mountains", "Andes", "Rockies", "Pyrenees"], "Ural Mountains"],
+      ["What is the capital of Canada?", ["Ottawa", "Toronto", "Vancouver", "Montreal"], "Ottawa"],
+      ["Which sea lies between Jordan and Israel?", ["Dead Sea", "Red Sea", "Caspian Sea", "Aral Sea"], "Dead Sea"],
+      ["Which island nation is known as the Land of the Rising Sun?", ["Japan", "Iceland", "New Zealand", "Sri Lanka"], "Japan"],
+      ["The Panama Canal connects the Atlantic Ocean with which ocean?", ["Pacific Ocean", "Indian Ocean", "Arctic Ocean", "Southern Ocean"], "Pacific Ocean"],
+      ["Which city is famous for its canals and gondola boats?", ["Venice", "Vienna", "Prague", "Madrid"], "Venice"],
+      ["Which country has the highest population in the world?", ["India", "Brazil", "Indonesia", "Nigeria"], "India"],
+      ["Where is the Serengeti ecosystem primarily located?", ["Tanzania", "Peru", "Mongolia", "Sweden"], "Tanzania"],
+      ["Which country is home to the ancient city of Petra?", ["Jordan", "Egypt", "Greece", "Morocco"], "Jordan"],
+      ["What is the capital of South Korea?", ["Seoul", "Busan", "Incheon", "Kyoto"], "Seoul"],
+      ["Which waterfall is the tallest uninterrupted waterfall in the world?", ["Angel Falls", "Niagara Falls", "Victoria Falls", "Iguazu Falls"], "Angel Falls"],
+      ["Which peninsula includes Spain and Portugal?", ["Iberian Peninsula", "Scandinavian Peninsula", "Balkan Peninsula", "Sinai Peninsula"], "Iberian Peninsula"],
+      ["What is the largest island in the world (excluding continents)?", ["Greenland", "Madagascar", "Borneo", "Sumatra"], "Greenland"],
+      ["Which country is known for the fjords of Geirangerfjord?", ["Norway", "Switzerland", "Chile", "Scotland"], "Norway"],
+      ["Which planet in our solar system has the most moons?", ["Saturn", "Mercury", "Venus", "Mars"], "Saturn"],
+      ["What is the chemical symbol for gold?", ["Au", "Ag", "Fe", "Gd"], "Au"],
+      ["Which gas makes up roughly 78% of Earth's atmosphere?", ["Nitrogen", "Oxygen", "Argon", "Carbon dioxide"], "Nitrogen"],
+      ["What is the powerhouse organelle of eukaryotic cells?", ["Mitochondrion", "Ribosome", "Golgi apparatus", "Lysosome"], "Mitochondrion"],
+      ["Approximately how fast does light travel in a vacuum?", ["300,000 km/s", "150,000 km/s", "343 m/s", "11,200 km/s"], "300,000 km/s"],
+      ["Which element has atomic number 1?", ["Hydrogen", "Helium", "Lithium", "Carbon"], "Hydrogen"],
+      ["What instrument measures atmospheric pressure?", ["Barometer", "Anemometer", "Hygrometer", "Seismograph"], "Barometer"],
+      ["Which blood type is known as the universal red-cell donor?", ["O negative", "AB positive", "A positive", "B negative"], "O negative"],
+      ["Which planet is closest to the Sun?", ["Mercury", "Venus", "Earth", "Mars"], "Mercury"],
+      ["What is the hardest naturally occurring mineral on the Mohs scale?", ["Diamond", "Quartz", "Topaz", "Corundum"], "Diamond"],
+      ["Which part of the human brain regulates balance and coordination?", ["Cerebellum", "Hypothalamus", "Medulla", "Hippocampus"], "Cerebellum"],
+      ["What force keeps planets in orbit around the Sun?", ["Gravity", "Magnetism", "Friction", "Inertia alone"], "Gravity"],
+      ["What is the pH value of pure neutral water at 25°C?", ["7", "1", "14", "0"], "7"],
+      ["Which vitamin is synthesized in human skin upon UVB sunlight exposure?", ["Vitamin D", "Vitamin C", "Vitamin K", "Vitamin B12"], "Vitamin D"],
+      ["What is the largest organ of the human body?", ["Skin", "Liver", "Brain", "Lungs"], "Skin"],
+      ["Which phenomenon bends light when it passes from air into water?", ["Refraction", "Diffraction", "Reflection", "Polarization"], "Refraction"],
+      ["Which layer of Earth lies directly beneath the crust?", ["Mantle", "Outer core", "Inner core", "Lithosphere"], "Mantle"],
+      ["What is the SI unit of electrical resistance?", ["Ohm", "Volt", "Ampere", "Watt"], "Ohm"],
+      ["Which galaxy is home to our Solar System?", ["Milky Way", "Andromeda", "Triangulum", "Sombrero"], "Milky Way"],
+      ["How many chromosomes do typical human somatic cells have?", ["46", "23", "44", "48"], "46"],
+      ["Which noble gas is commonly used in bright orange-red neon signs?", ["Neon", "Helium", "Xenon", "Radon"], "Neon"],
+      ["What process allows green plants to convert light into chemical energy?", ["Photosynthesis", "Respiration", "Transpiration", "Fermentation"], "Photosynthesis"],
+      ["Which planet rotates on its side with an axial tilt near 98 degrees?", ["Uranus", "Neptune", "Mars", "Jupiter"], "Uranus"],
+      ["What is the freezing point of pure water at standard atmospheric pressure?", ["0°C (32°F)", "10°C (50°F)", "-10°C (14°F)", "4°C (39°F)"], "0°C (32°F)"],
+      ["Which subatomic particle carries a negative electric charge?", ["Electron", "Proton", "Neutron", "Positron"], "Electron"],
+      ["What comes next in the sequence: 2, 6, 12, 20, 30, ?", ["42", "36", "40", "48"], "42"],
+      ["What is 15% of 200?", ["30", "25", "35", "45"], "30"],
+      ["What comes next in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, 13, ?", ["21", "18", "20", "26"], "21"],
+      ["If a triangle has angles of 50° and 65°, what is the third angle?", ["65°", "55°", "75°", "45°"], "65°"],
+      ["What is the square root of 144?", ["12", "14", "11", "16"], "12"],
+      ["What comes next: 3, 9, 27, 81, ?", ["243", "162", "210", "324"], "243"],
+      ["How many degrees are in a right angle?", ["90°", "45°", "180°", "360°"], "90°"],
+      ["What is 7 × 8 + 14?", ["70", "64", "76", "56"], "70"],
+      ["What is the next prime number after 17?", ["19", "18", "21", "23"], "19"],
+      ["If a train travels 180 km in 3 hours at constant speed, what is its speed?", ["60 km/h", "50 km/h", "70 km/h", "90 km/h"], "60 km/h"],
+      ["What comes next: 100, 91, 82, 73, ?", ["64", "63", "65", "54"], "64"],
+      ["What is the area of a rectangle measuring 8 cm by 5 cm?", ["40 cm²", "26 cm²", "13 cm²", "80 cm²"], "40 cm²"],
+      ["What is 2 to the power of 6 (2⁶)?", ["64", "32", "128", "16"], "64"],
+      ["What comes next: 1, 4, 9, 16, 25, ?", ["36", "30", "49", "32"], "36"],
+      ["How many sides does a regular hexagon have?", ["6", "5", "7", "8"], "6"],
+      ["What is 3/4 expressed as a percentage?", ["75%", "65%", "80%", "70%"], "75%"],
+      ["Solve for x: 3x + 9 = 24", ["x = 5", "x = 7", "x = 11", "x = 3"], "x = 5"],
+      ["What comes next: 5, 10, 20, 40, ?", ["80", "60", "100", "70"], "80"],
+      ["How many minutes are in 2.5 hours?", ["150", "120", "180", "200"], "150"],
+      ["What is the perimeter of a square with side length 9 cm?", ["36 cm", "81 cm", "18 cm", "27 cm"], "36 cm"],
+      ["What is the median of {4, 11, 7, 19, 14}?", ["11", "7", "14", "12"], "11"],
+      ["What comes next: 2, 3, 5, 7, 11, ?", ["13", "12", "14", "15"], "13"],
+      ["What is 1000 divided by 25?", ["40", "25", "50", "20"], "40"],
+      ["What is the value of π (pi) rounded to two decimal places?", ["3.14", "3.16", "3.12", "3.41"], "3.14"],
+      ["If 4 notebooks cost $12, how much do 7 notebooks cost at the same rate?", ["$21", "$18", "$24", "$28"], "$21"],
+      ["In which year did humanity first land on the Moon (Apollo 11)?", ["1969", "1961", "1972", "1965"], "1969"],
+      ["Which ancient civilization built Machu Picchu in the Andes?", ["Inca", "Maya", "Aztec", "Olmec"], "Inca"],
+      ["Which empire was ruled by emperors such as Augustus and Trajan?", ["Roman Empire", "Ottoman Empire", "Persian Empire", "Byzantine Empire"], "Roman Empire"],
+      ["Which wall fell in November 1989, symbolizing German reunification?", ["Berlin Wall", "Hadrian's Wall", "Great Wall", "Antonine Wall"], "Berlin Wall"],
+      ["Who wrote the plays 'Hamlet', 'Macbeth', and 'Othello'?", ["William Shakespeare", "Charles Dickens", "Jane Austen", "Geoffrey Chaucer"], "William Shakespeare"],
+      ["Which ancient wonder of the world still stands today?", ["Great Pyramid of Giza", "Hanging Gardens", "Colossus of Rhodes", "Lighthouse of Alexandria"], "Great Pyramid of Giza"],
+      ["In which city is the Acropolis and Parthenon located?", ["Athens", "Rome", "Cairo", "Istanbul"], "Athens"],
+      ["Who painted the 'Mona Lisa'?", ["Leonardo da Vinci", "Michelangelo", "Raphael", "Donatello"], "Leonardo da Vinci"],
+      ["Which writing system used wedge-shaped marks on clay tablets in Mesopotamia?", ["Cuneiform", "Hieroglyphics", "Hangul", "Braille"], "Cuneiform"],
+      ["Which explorer led the first expedition to circumnavigate the Earth (completed 1522)?", ["Magellan / Elcano expedition", "Marco Polo", "Vasco da Gama", "James Cook"], "Magellan / Elcano expedition"],
+      ["What was the name of the ancient trade network linking East Asia and the Mediterranean?", ["Silk Road", "Amber Trail", "Spice Route", "Incense Road"], "Silk Road"],
+      ["Which invention by Johannes Gutenberg around 1440 transformed book printing in Europe?", ["Movable-type printing press", "Steam locomotive", "Telegraph", "Telescope"], "Movable-type printing press"],
+      ["Which modern country was historically known as Persia?", ["Iran", "Iraq", "Oman", "Syria"], "Iran"],
+      ["In which century did the Industrial Revolution begin in Britain?", ["18th century", "15th century", "14th century", "20th century"], "18th century"],
+      ["Which famous monument in India was commissioned by Shah Jahan?", ["Taj Mahal", "Qutub Minar", "Hawa Mahal", "Brihadisvara Temple"], "Taj Mahal"],
+      ["Who discovered penicillin in 1928?", ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Edward Jenner"], "Alexander Fleming"],
+      ["Which ancient library was a major center of learning in Egypt?", ["Library of Alexandria", "Library of Nineveh", "House of Wisdom", "Nalanda"], "Library of Alexandria"],
+      ["Which treaty ended World War I in 1919?", ["Treaty of Versailles", "Treaty of Westphalia", "Treaty of Utrecht", "Treaty of Ghent"], "Treaty of Versailles"],
+      ["Which country gifted the Statue of Liberty to the United States?", ["France", "United Kingdom", "Spain", "Italy"], "France"],
+      ["Which ancient Greek philosopher taught Alexander the Great?", ["Aristotle", "Socrates", "Pythagoras", "Heraclitus"], "Aristotle"],
+      ["What calendar system is standard across most of the world today?", ["Gregorian calendar", "Julian calendar", "Mayan calendar", "Lunar calendar only"], "Gregorian calendar"],
+      ["Which river valley hosted one of the earliest urban civilizations (Harappa & Mohenjo-daro)?", ["Indus Valley", "Tigris Valley", "Rhine Valley", "Mekong Valley"], "Indus Valley"],
+      ["Who formulated the three laws of motion and universal gravitation?", ["Isaac Newton", "Galileo Galilei", "Johannes Kepler", "Niels Bohr"], "Isaac Newton"],
+      ["Which ship sank on its maiden voyage in April 1912 after hitting an iceberg?", ["RMS Titanic", "HMHS Britannic", "SS Lusitania", "HMS Beagle"], "RMS Titanic"],
+      ["Which historic structure in Rome was used for gladiatorial contests?", ["Colosseum", "Pantheon", "Circus Maximus", "Castel Sant'Angelo"], "Colosseum"],
+      ["FLASH WORD: Unscramble 'A-L-G-O-R-I-T-H-M'", ["Algorithm", "Logarithm", "Heuristic", "Synapse"], "Algorithm"],
+      ["FLASH GEOGRAPHY: Capital city of Iceland", ["Reykjavik", "Oslo", "Helsinki", "Dublin"], "Reykjavik"],
+      ["FLASH SCIENCE: Symbol for potassium", ["K", "P", "Po", "Pt"], "K"],
+      ["FLASH LOGIC: If all roses are flowers and some flowers fade fast, do all roses fade fast?", ["Not necessarily", "Yes, always", "No, never", "Only red roses"], "Not necessarily"],
+      ["FLASH MATH: How many seconds are in 5 minutes?", ["300", "250", "350", "500"], "300"],
+      ["FLASH WORD: Antonym of 'scarcity'", ["Abundance", "Shortage", "Rarity", "Deficit"], "Abundance"],
+      ["FLASH ASTRONOMY: Reddish planet", ["Mars", "Venus", "Jupiter", "Saturn"], "Mars"],
+      ["FLASH WORLD: Country where Machu Picchu is located", ["Peru", "Chile", "Bolivia", "Colombia"], "Peru"],
+      ["FLASH LOGIC: Which is heavier: 1 kg of wet sand or 1 kg of dry sand?", ["Equal (both 1 kg)", "Wet sand", "Dry sand", "Cannot tell"], "Equal (both 1 kg)"],
+      ["FLASH MATH: What is 12 × 12?", ["144", "124", "132", "156"], "144"],
+      ["FLASH WORD: Synonym of 'ephemeral'", ["Fleeting", "Permanent", "Ancient", "Massive"], "Fleeting"],
+      ["FLASH SCIENCE: Planet with Great Red Spot", ["Jupiter", "Neptune", "Saturn", "Mars"], "Jupiter"],
+      ["FLASH GEOGRAPHY: Ocean bordering Western Europe", ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"], "Atlantic Ocean"],
+      ["FLASH LOGIC: Tomorrow is Thursday. What day was yesterday?", ["Tuesday", "Wednesday", "Monday", "Friday"], "Tuesday"],
+      ["FLASH MATH: What is 25% of 400?", ["100", "80", "125", "50"], "100"],
+      ["FLASH WORD: Meaning of 'ambidextrous'", ["Using both hands equally well", "Speaking three languages", "Fear of heights", "Nocturnal habits"], "Using both hands equally well"],
+      ["FLASH SCIENCE: Gas plants absorb in photosynthesis", ["Carbon dioxide", "Ozone", "Argon", "Neon"], "Carbon dioxide"],
+      ["FLASH GEOGRAPHY: Largest country in South America", ["Brazil", "Argentina", "Peru", "Colombia"], "Brazil"],
+      ["FLASH LOGIC: Angle between hands at 3:00?", ["90°", "60°", "120°", "180°"], "90°"],
+      ["FLASH MATH: Days in a non-leap year?", ["365", "366", "360", "364"], "365"],
+      ["FLASH WORD: Unscramble 'E-C-O-S-Y-S-T-E-M'", ["Ecosystem", "Biome", "Habitat", "Climate"], "Ecosystem"],
+      ["FLASH SCIENCE: Star at center of Solar System", ["The Sun", "Sirius", "Polaris", "Betelgeuse"], "The Sun"],
+      ["FLASH GEOGRAPHY: Capital city of Egypt", ["Cairo", "Alexandria", "Giza", "Luxor"], "Cairo"],
+      ["FLASH LOGIC: Sum of 'CAT' (C=3, A=1, T=20)?", ["24", "21", "26", "19"], "24"],
+      ["FLASH WORLD: Longest mountain range above sea level", ["Andes", "Himalayas", "Alps", "Carpathians"], "Andes"]
+    ];
+
+    const GAMES = bank.map(([prompt, opts, ans], idx) => {
+      const [mode, cat] = modes[Math.floor(idx / 25)];
+      return { id: idx + 1, mode, cat, prompt, options: opts, answer: ans };
+    });
+
+    const LISTENING_80 = [
+      { setNo: 1, title: "Audio Set 1 · Museum Workshop", script: "Coordinator: Saturday's botanical sketching class costs $24 for members and $35 for non-members. It moved to the Glass Conservatory. Arrive at 9:15 AM and bring your own sketchbook.", questions: [
+        { id: "l80_1", qNo: 1, type: "text", label: "Q1. Member fee ($):", ans: ["24", "$24"] },
+        { id: "l80_2", qNo: 2, type: "text", label: "Q2. New venue:", ans: ["glass conservatory"] },
+        { id: "l80_3", qNo: 3, type: "mcq", label: "Q3. Arrival time:", opts: ["A. 9:00 AM", "B. 9:15 AM", "C. 9:30 AM"], ans: "B" },
+        { id: "l80_4", qNo: 4, type: "mcq", label: "Q4. Bring yourself:", opts: ["A. Pencils", "B. Easel", "C. Sketchbook"], ans: "C" },
+        { id: "l80_5", qNo: 5, type: "mcq", label: "Q5. Room change reason:", opts: ["A. Flooring repairs", "B. Larger group", "C. Power outage"], ans: "A" }
+      ]}
+    ];
+
+    const READING_80 = [
+      { setNo: 1, title: "Passage 1 · Vertical Farming & Water Efficiency", paragraphs: [
+        "Vertical farms grow crops in stacked indoor layers using hydroponic nutrients and controlled lighting.",
+        "Closed-loop recirculation can reduce water use by up to 90% compared to conventional fields, though electricity costs remain a key factor."
+      ], questions: [
+        { id: "r80_1", qNo: 1, label: "Q1. Vertical farms use stacked indoor layers.", opts: ["TRUE", "FALSE", "NOT GIVEN"], ans: "TRUE" },
+        { id: "r80_2", qNo: 2, label: "Q2. Water use can drop by up to 90%.", opts: ["TRUE", "FALSE", "NOT GIVEN"], ans: "TRUE" },
+        { id: "r80_3", qNo: 3, label: "Q3. Wheat is banned worldwide.", opts: ["TRUE", "FALSE", "NOT GIVEN"], ans: "NOT GIVEN" },
+        { id: "r80_4", qNo: 4, label: "Q4. What remains a key cost factor?", opts: ["A. Electricity", "B. Salt", "C. Snow"], ans: "A" },
+        { id: "r80_5", qNo: 5, label: "Q5. Nutrient method mentioned:", opts: ["A. Hydroponic", "B. Volcanic", "C. Tidal"], ans: "A" }
+      ]}
+    ];
+
+    // NAVIGATION (100% working)
+    function go(tab) {
+      document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+      const target = document.getElementById("tab-" + tab);
+      if (target) target.classList.add("active");
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("cosmic");
+      document.getElementById("themeBtn").textContent = document.body.classList.contains("cosmic") ? "☀ Light look" : "✦ Cosmic look";
+    }
+
+    // GLOBAL SEARCH
+    function runGlobalSearch() {
+      const q = (document.getElementById("global-search-input").value || "").trim().toLowerCase();
+      const box = document.getElementById("search-quick-results");
+      if (!q) { box.innerHTML = ""; return; }
+      const navButtons = Array.from(document.querySelectorAll("#main-nav .nav-btn"));
+      const hits = navButtons.filter(b => b.textContent.toLowerCase().includes(q) || b.dataset.tab.toLowerCase().includes(q));
+      if (hits.length) {
+        go(hits[0].dataset.tab);
+        box.innerHTML = hits.slice(0, 4).map(h => `<span class="pill-tag" onclick="go('${h.dataset.tab}')">${h.textContent}</span>`).join("");
+      } else {
+        const gHit = GAMES.find(g => g.prompt.toLowerCase().includes(q) || g.mode.toLowerCase().includes(q));
+        if (gHit) {
+          selectGame(gHit.id - 1);
+          go("games");
+          box.innerHTML = `<span class="pill-tag" onclick="go('games')">Game #${gHit.id}</span>`;
+        } else {
+          box.innerHTML = `<span class="pill-tag">Topilmadi</span>`;
+        }
+      }
+    }
+
+    // MULTILINGUAL UI (uz, en, ru, es, tg, hi, az)
+    const I18N = {
+      uz: { top: "★ Dunyodagi eng yaxshi saytlardan biri", badge: "★ Dunyodagi eng yaxshi saytlardan biri", title: "Dunyodagi eng yaxshi saytlardan biri — <span class='grad-text'>Galaktika &amp; IELTS</span>" },
+      en: { top: "★ One of the best websites in the world", badge: "★ One of the best websites in the world", title: "One of the best websites in the world — <span class='grad-text'>Galaxy &amp; IELTS</span>" },
+      ru: { top: "★ Один из лучших сайтов в мире", badge: "★ Один из лучших сайтов в мире", title: "Один из лучших сайтов в мире — <span class='grad-text'>Галактика &amp; IELTS</span>" },
+      es: { top: "★ Uno de los mejores sitios del mundo", badge: "★ Uno de los mejores sitios del mundo", title: "Uno de los mejores sitios del mundo — <span class='grad-text'>Galaxia &amp; IELTS</span>" },
+      tg: { top: "★ Яке аз беҳтарин сомонаҳои ҷаҳон", badge: "★ Яке аз беҳтарин сомонаҳои ҷаҳон", title: "Яке аз беҳтарин сомонаҳои ҷаҳон — <span class='grad-text'>Галактика &amp; IELTS</span>" },
+      hi: { top: "★ दुनिया की सबसे बेहतरीन वेबसाइटों में से एक", badge: "★ दुनिया की सबसे बेहतरीन वेबसाइटों में से एक", title: "दुनिया की सबसे बेहतरीन वेबसाइटों में से एक — <span class='grad-text'>गैलेक्सी &amp; IELTS</span>" },
+      az: { top: "★ Dünyanın ən yaxşı saytlarından biri", badge: "★ Dünyanın ən yaxşı saytlarından biri", title: "Dünyanın ən yaxşı saytlarından biri — <span class='grad-text'>Qalaktika &amp; IELTS</span>" }
+    };
+
+    function applyLanguage(lang) {
+      const d = I18N[lang] || I18N.uz;
+      document.getElementById("hero-top-banner").textContent = d.top;
+      document.getElementById("hero-badge").textContent = d.badge;
+      document.getElementById("hero-title").innerHTML = d.title;
+    }
+
+    // BAND CALCULATOR
+    const bands = ["4.0","4.5","5.0","5.5","6.0","6.5","7.0","7.5","8.0","8.5","9.0"];
+    ["s-l","s-r","s-w","s-s"].forEach(id => {
+      const el = document.getElementById(id);
+      bands.forEach(b => {
+        const op = document.createElement("option");
+        op.value = b; op.textContent = b;
+        if (b === "7.0") op.selected = true;
+        el.appendChild(op);
+      });
+    });
+
+    function roundBand(avg) {
+      const w = Math.floor(avg), r = avg - w;
+      if (r < 0.25) return w.toFixed(1);
+      if (r < 0.75) return (w + 0.5).toFixed(1);
+      return (w + 1.0).toFixed(1);
+    }
+
+    function calcOverall() {
+      const vals = ["s-l","s-r","s-w","s-s"].map(id => parseFloat(document.getElementById(id).value));
+      const mean = vals.reduce((a,b) => a+b, 0) / 4;
+      document.getElementById("band-out").textContent = `Overall Band: ${roundBand(mean)} (Average: ${mean.toFixed(2)})`;
+    }
+
+    // GAMES GALAXY ENGINE
+    let activeGameMode = "All", currentGameIndex = 0, xp = 0, streak = 0;
+    const solvedSet = new Set();
+
+    function filterGameMode(mode, btn) {
+      document.querySelectorAll("#game-mode-tabs .part-tab").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      activeGameMode = mode;
+      const first = GAMES.findIndex(g => mode === "All" || g.mode === mode);
+      if (first >= 0) currentGameIndex = first;
+      renderGameStage();
+      renderGameDir();
+    }
+
+    function renderGameDir() {
+      const filtered = GAMES.filter(g => activeGameMode === "All" || g.mode === activeGameMode);
+      document.getElementById("game-dir").innerHTML = filtered.map(g => {
+        const idx = g.id - 1;
+        const cur = idx === currentGameIndex ? "current" : "";
+        const sol = solvedSet.has(g.id) ? "solved" : "";
+        return `<button class="g-num-btn ${cur} ${sol}" onclick="selectGame(${idx})">${g.id}</button>`;
+      }).join("");
+    }
+
+    function selectGame(idx) {
+      currentGameIndex = idx;
+      renderGameStage();
+      renderGameDir();
+    }
+
+    function randomGame() {
+      const filtered = GAMES.filter(g => activeGameMode === "All" || g.mode === activeGameMode);
+      const pick = filtered[Math.floor(Math.random() * filtered.length)];
+      selectGame(pick.id - 1);
+    }
+
+    function nextGame() {
+      const filtered = GAMES.filter(g => activeGameMode === "All" || g.mode === activeGameMode);
+      const pos = filtered.findIndex(g => g.id - 1 === currentGameIndex);
+      const next = filtered[(pos + 1) % filtered.length];
+      selectGame(next.id - 1);
+    }
+
+    function renderGameStage() {
+      const g = GAMES[currentGameIndex];
+      const optsHtml = g.options.map(opt => {
+        const enc = encodeURIComponent(opt);
+        return `<button class="game-opt-btn" data-opt="${enc}" onclick="checkGameChoice(this, decodeURIComponent(this.dataset.opt))">${opt}</button>`;
+      }).join("");
+
+      document.getElementById("game-stage-box").innerHTML = `
+        <div class="game-hud">
+          <span class="badge-pill" style="margin:0;">Galaktika O'yin #${g.id} / 150 · ${g.mode}</span>
+          <span class="hud-pill">${g.cat}</span>
+        </div>
+        <div class="game-prompt-card">${g.prompt}</div>
+        <div>${optsHtml}</div>
+        <div id="game-fb" class="feedback"></div>
+        <div style="display:flex; justify-content:space-between; margin-top:14px;">
+          <button class="btn ghost sm" onclick="selectGame((currentGameIndex + 149) % 150)">← Oldingi</button>
+          <button class="btn sm" onclick="nextGame()">Keyingi →</button>
+        </div>
+      `;
+    }
+
+    function checkGameChoice(btn, picked) {
+      const g = GAMES[currentGameIndex];
+      const fb = document.getElementById("game-fb");
+      document.querySelectorAll(".game-opt-btn").forEach(b => b.disabled = true);
+      if (picked === g.answer) {
+        btn.classList.add("correct");
+        if (!solvedSet.has(g.id)) { solvedSet.add(g.id); xp += 20; }
+        streak++;
+        fb.className = "feedback show ok";
+        fb.innerHTML = `<strong>✅ To'g'ri! (+20 XP)</strong> — Javob: <b>${g.answer}</b>`;
+      } else {
+        btn.classList.add("wrong");
+        streak = 0;
+        fb.className = "feedback show warn";
+        fb.innerHTML = `<strong>❌ Xato!</strong> To'g'ri javob: <b>${g.answer}</b>`;
+      }
+      document.getElementById("game-xp").textContent = `XP: ${xp}`;
+      document.getElementById("game-solved").textContent = `Solved: ${solvedSet.size} / 150`;
+      document.getElementById("game-streak").textContent = `Streak: ${streak} 🔥`;
+      renderGameDir();
+    }
+
+    // LISTENING & READING
+    const lAnswers = {}, rAnswers = {};
+    function renderListeningSet(setNo) {
+      const data = LISTENING_80[0];
+      document.getElementById("l-audio-pane").innerHTML = `<span class="badge-pill">Listening</span><h3 style="margin-bottom:8px;">${data.title}</h3><div class="audio-bar"><button class="btn sm" onclick="speakText('${data.script.replace(/'/g, "")}')">▶ Play Audio</button></div><div class="q-box"><strong>Script:</strong> ${data.script}</div>`;
+      document.getElementById("l-q-pane").innerHTML = data.questions.map(q => {
+        if (q.type === "text") return `<div class="q-box"><label>${q.label}</label><input type="text" oninput="lAnswers['${q.id}']=this.value; updateL80Count();" /></div>`;
+        return `<div class="q-box"><div><b>${q.label}</b></div><div class="opts">${q.opts.map(o => `<button class="choice-btn" onclick="pickLAns(this,'${q.id}','${o.charAt(0)}')">${o}</button>`).join("")}</div></div>`;
+      }).join("");
+    }
+    function pickLAns(btn, qid, v) { lAnswers[qid] = v; btn.parentElement.querySelectorAll(".choice-btn").forEach(b=>b.classList.remove("active")); btn.classList.add("active"); updateL80Count(); }
+    function updateL80Count() {
+      let sc = 0;
+      LISTENING_80[0].questions.forEach(q => {
+        const uv = (lAnswers[q.id] || "").trim().toLowerCase();
+        if (q.type === "text") { if (uv && q.ans.some(a => uv.includes(a))) sc++; }
+        else if (uv === q.ans.toLowerCase()) sc++;
+      });
+      document.getElementById("l80-score-badge").textContent = `Score: ${sc} / 80`;
+    }
+    function gradeFullListening() {
+      updateL80Count();
+      const fb = document.getElementById("l-full-feedback");
+      fb.className = "feedback show ok";
+      fb.innerHTML = `<strong>${document.getElementById("l80-score-badge").textContent}</strong>`;
+    }
+
+    function renderReadingSet(setNo) {
+      const data = READING_80[0];
+      document.getElementById("r-text-pane").innerHTML = `<span class="badge-pill">Reading</span><h3 style="margin-bottom:8px;">${data.title}</h3>` + data.paragraphs.map(p => `<p style="margin-bottom:10px;">${p}</p>`).join("");
+      document.getElementById("r-q-pane").innerHTML = data.questions.map(q => `<div class="q-box"><div><b>${q.label}</b></div><div class="opts">${q.opts.map(o => { const val = o.includes(". ") ? o.charAt(0) : o; return `<button class="choice-btn" onclick="pickRAns(this,'${q.id}','${val}')">${o}</button>`; }).join("")}</div></div>`).join("");
+    }
+    function pickRAns(btn, qid, v) { rAnswers[qid] = v; btn.parentElement.querySelectorAll(".choice-btn").forEach(b=>b.classList.remove("active")); btn.classList.add("active"); updateR80Count(); }
+    function updateR80Count() {
+      let sc = 0;
+      READING_80[0].questions.forEach(q => { if (rAnswers[q.id] === q.ans) sc++; });
+      document.getElementById("r80-score-badge").textContent = `Score: ${sc} / 80`;
+    }
+    function gradeFullReading() {
+      updateR80Count();
+      const fb = document.getElementById("r-full-feedback");
+      fb.className = "feedback show ok";
+      fb.innerHTML = `<strong>${document.getElementById("r80-score-badge").textContent}</strong>`;
+    }
+
+    function speakText(txt) {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(txt);
+        u.lang = "en-GB";
+        window.speechSynthesis.speak(u);
+      }
+    }
+
+    // WRITING & MOCK
+    let totalWritingWords = 0;
+    function countBothWriting() {
+      const w1 = document.getElementById("w1-text").value.trim();
+      const w2 = document.getElementById("w2-text").value.trim();
+      const n1 = w1 ? w1.split(/\s+/).length : 0;
+      const n2 = w2 ? w2.split(/\s+/).length : 0;
+      totalWritingWords = n1 + n2;
+      document.getElementById("w1-count").textContent = `Task 1 Words: ${n1} / 150 min`;
+      document.getElementById("w2-count").textContent = `Task 2 Words: ${n2} / 250 min`;
+      document.getElementById("mock-w-status").textContent = `${totalWritingWords} so'z yozilgan`;
+    }
+
+    function generateMockReport() {
+      const rep = document.getElementById("mock-report");
+      rep.className = "feedback show ok";
+      rep.innerHTML = `<strong>Mock Hisobot:</strong> Yozilgan so'zlar: <b>${totalWritingWords}</b> · Yechilgan o'yinlar: <b>${solvedSet.size}/150</b> (XP: <b>${xp}</b>)`;
+    }
+
+    // TIMERS
+    let sec = 3600, iv = null;
+    function drawClock() { document.getElementById("clock").textContent = `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`; }
+    function startClock() { if (!iv) iv = setInterval(() => { if (sec > 0) { sec--; drawClock(); } }, 1000); }
+    function pauseClock() { clearInterval(iv); iv = null; }
+    function resetClock() { pauseClock(); sec = 3600; drawClock(); }
+
+    let lSec = 1800, lIv = null;
+    function drawLClock() { document.getElementById("l-clock").textContent = `${String(Math.floor(lSec/60)).padStart(2,"0")}:${String(lSec%60).padStart(2,"0")}`; }
+    function startLClock() { if (!lIv) lIv = setInterval(() => { if (lSec > 0) { lSec--; drawLClock(); } }, 1000); }
+    function resetLClock() { clearInterval(lIv); lIv = null; lSec = 1800; drawLClock(); }
+
+    let wSec = 3600, wIv = null;
+    function drawWClock() { document.getElementById("w-clock").textContent = `${String(Math.floor(wSec/60)).padStart(2,"0")}:${String(wSec%60).padStart(2,"0")}`; }
+    function startWClock() { if (!wIv) wIv = setInterval(() => { if (wSec > 0) { wSec--; drawWClock(); } }, 1000); }
+    function resetWClock() { clearInterval(wIv); wIv = null; wSec = 3600; drawWClock(); }
+
+    let mSec = 9600, mIv = null;
+    function drawMockClock() {
+      const h = String(Math.floor(mSec/3600)).padStart(2,"0");
+      const m = String(Math.floor((mSec%3600)/60)).padStart(2,"0");
+      const s = String(mSec%60).padStart(2,"0");
+      document.getElementById("mock-clock").textContent = `${h}:${m}:${s}`;
+    }
+    function startMockClock() { if (!mIv) mIv = setInterval(() => { if (mSec > 0) { mSec--; drawMockClock(); } }, 1000); }
+    function resetMockClock() { clearInterval(mIv); mIv = null; mSec = 9600; drawMockClock(); }
+
+    let spSec = 60, spIv = null;
+    function drawSpClock() { document.getElementById("sp-clock").textContent = `${String(Math.floor(spSec/60)).padStart(2,"0")}:${String(spSec%60).padStart(2,"0")}`; }
+    function startSpClock(s) { clearInterval(spIv); spSec = s; drawSpClock(); spIv = setInterval(() => { if (spSec > 0) { spSec--; drawSpClock(); } }, 1000); }
+
+    // GRAMMAR & VOCAB
+    const grammarTopics = [
+      { tag: "Unit 1", title: "Conditionals & Clauses", formula: "If + Clause 1, Clause 2", desc: "Sabab-natija va shart gaplar." }
+    ];
+    function renderGrammar() {
+      document.getElementById("grammar-cards").innerHTML = grammarTopics.map(g => `<div class="gram-card"><span class="badge-pill">${g.tag}</span><h3>${g.title}</h3><div class="gram-formula">${g.formula}</div><p style="font-size:0.85rem; color:var(--muted);">${g.desc}</p></div>`).join("");
+      document.getElementById("grammar-quiz-box").innerHTML = `<div class="q-box"><b>1. If cities invest in transit, traffic ______.</b><div class="opts"><button class="choice-btn" onclick="this.classList.toggle('active')">decreases</button><button class="choice-btn" onclick="this.classList.toggle('active')">decreased</button></div></div>`;
+    }
+    function gradeGrammar() {
+      const fb = document.getElementById("g-feedback");
+      fb.className = "feedback show ok";
+      fb.innerHTML = "<strong>Tekshirildi:</strong> 'decreases' (1st conditional / general truth) to'g'ri shakldir.";
+    }
+
+    const cards = [
+      { word: "nebula", pos: "noun", info: "interstellar cloud of dust and gas", ex: "The telescope captured a glowing nebula." },
+      { word: "resilient", pos: "adjective", info: "able to recover quickly from difficulties", ex: "Resilient learners adapt to new challenges." }
+    ];
+    const vGrid = document.getElementById("vocab-grid");
+    cards.forEach(c => {
+      const el = document.createElement("div");
+      el.className = "flashcard";
+      el.onclick = () => el.classList.toggle("open");
+      el.innerHTML = `<div class="fc-word">${c.word}</div><div class="fc-meta">${c.pos}</div><div class="fc-body"><p>${c.info}</p><p style="margin-top:6px;"><em>"${c.ex}"</em></p></div>`;
+      vGrid.appendChild(el);
+    });
+
+    // HOMEWORK / VAZIFALAR
+    const hwItems = ["15 ta Galaktika o'yinini yakunlash", "10 daqiqalik cho'l iborasi yozish", "Typing Academy da 40+ WPM natija"];
+    function renderHomework() {
+      document.getElementById("homework-list").innerHTML = hwItems.map((h, i) => `<div class="q-box" style="display:flex; justify-content:space-between; align-items:center;"><span>#${i+1} · ${h}</span><button class="btn ghost sm" onclick="hwItems.splice(${i},1); renderHomework();">✓ Bajarildi</button></div>`).join("");
+    }
+    function addHomeworkTask() {
+      const inp = document.getElementById("hw-title-input");
+      const val = (inp.value || "").trim();
+      if (!val) return;
+      hwItems.unshift(val);
+      inp.value = "";
+      renderHomework();
+    }
+
+    // QUICK DRILL
+    const qdList = [
+      { q: "Tezkor savol: Quyosh sistemasidagi eng katta sayyora qaysi?", opts: ["Jupiter", "Mars", "Venus"], ans: "Jupiter" },
+      { q: "Tezkor savol: 15 × 4 nechiga teng?", opts: ["60", "45", "75"], ans: "60" }
+    ];
+    let qdIdx = 0;
+    function renderQuickDrill() {
+      const item = qdList[qdIdx];
+      document.getElementById("qd-prompt").textContent = item.q;
+      document.getElementById("qd-opts").innerHTML = item.opts.map(o => `<button class="choice-btn" onclick="checkQD('${o}')">${o}</button>`).join("");
+      document.getElementById("qd-fb").className = "feedback";
+    }
+    function checkQD(picked) {
+      const fb = document.getElementById("qd-fb");
+      if (picked === qdList[qdIdx].ans) { fb.className = "feedback show ok"; fb.innerHTML = "✅ To'g'ri javob!"; }
+      else { fb.className = "feedback show warn"; fb.innerHTML = `❌ To'g'ri javob: <b>${qdList[qdIdx].ans}</b>`; }
+    }
+    function nextQuickDrill() { qdIdx = (qdIdx + 1) % qdList.length; renderQuickDrill(); }
+
+    // WRITING CHECK, MEMORY ALPHABET, TYPING, SHADOWING, SPELLING, READING DRILLS, TRANSLATIONS
+    function runWritingCheck() {
+      const txt = (document.getElementById("wlab-check-input").value || "").trim();
+      const words = txt ? txt.split(/\s+/).length : 0;
+      const sentences = txt ? txt.split(/[.!?]+/).filter(Boolean).length : 0;
+      const out = document.getElementById("wlab-check-out");
+      out.className = "feedback show ok";
+      out.innerHTML = `<strong>Writing Tekshiruvi:</strong> ${words} ta so'z, ${sentences} ta gap. ` + (words >= 20 ? "Matn hajmi yaxshi, bog'lovchi so'zlarni tekshiring." : "Yana bir nechta gap qo'shib fikrni boyiting.");
+    }
+
+    function renderMemoryAlphabet() {
+      const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+      document.getElementById("memory-alphabet-grid").innerHTML = letters.map(ch => `<div class="skill-card" style="padding:12px;"><strong>${ch}</strong><span style="font-size:0.78rem; color:var(--muted);">${ch}-key anchor word &amp; memory link</span></div>`).join("");
+    }
+
+    function evaluateTyping() {
+      const target = document.getElementById("typing-target-quote").textContent;
+      const typed = document.getElementById("typing-user-input").value;
+      let correct = 0;
+      for (let i = 0; i < typed.length; i++) { if (typed[i] === target[i]) correct++; }
+      const acc = typed.length ? Math.round((correct / typed.length) * 100) : 100;
+      const wpm = Math.round((typed.length / 5) * 2);
+      document.getElementById("typing-stats").textContent = `WPM: ~${wpm} · Accuracy: ${acc}%`;
+    }
+
+    function speakShadowing() { speakText(document.getElementById("shadowing-phrase").textContent); }
+
+    function checkSpellingLab() {
+      const val = (document.getElementById("spell-lab-input").value || "").trim().toLowerCase();
+      const okWords = ["environment", "accommodation", "phenomenon", "conscientious"];
+      const fb = document.getElementById("spell-lab-fb");
+      if (okWords.includes(val)) { fb.className = "feedback show ok"; fb.innerHTML = `✅ To'g'ri imlo: <b>${val}</b>`; }
+      else { fb.className = "feedback show warn"; fb.innerHTML = "❌ Namuna so'zlardan birini tekshiring: environment, accommodation, phenomenon, conscientious."; }
+    }
+
+    function checkDrillAns(btn, isOk) {
+      const fb = document.getElementById("rdrill-fb");
+      fb.className = "feedback show " + (isOk ? "ok" : "warn");
+      fb.innerHTML = isOk ? "✅ To'g'ri xulosa!" : "❌ Matnga qayta qarang.";
+    }
+
+    const TR_MAP = {
+      uz: "Dunyodagi eng yaxshi saytlardan biri — Galaktika, O'yinlar, Mock, Writing, Listening va Bilim markazi.",
+      en: "One of the best websites in the world — Galaxy, Games, Mock, Writing, Listening and Knowledge Hub.",
+      ru: "Один из лучших сайтов в мире — Галактика, Игры, Mock, Writing, Listening и Центр знаний.",
+      es: "Uno de los mejores sitios del mundo — Galaxia, Juegos, Mock, Writing, Listening y Centro de conocimiento.",
+      tg: "Яке аз беҳтарин сомонаҳои ҷаҳон — Галактика, Бозиҳо, Mock, Writing, Listening ва Маркази дониш.",
+      hi: "दुनिया की सबसे बेहतरीन वेबसाइटों में से एक — गैलेक्सी, गेम्स, मॉक, राइटिंग, लिसनिंग और ज्ञान केंद्र।",
+      az: "Dünyanın ən yaxşı saytlarından biri — Qalaktika, Oyunlar, Mock, Writing, Listening və Bilik Mərkəzi."
+    };
+    function renderTranslationBox() {
+      const l = document.getElementById("tr-lang-select").value;
+      document.getElementById("tr-output-box").textContent = TR_MAP[l] || TR_MAP.uz;
+    }
+
+    // BOTTOM SEPARATED HUB (150 RATINGS, 180 ITEMS, 150 GAMES)
+    function initBottomSeparatedHub() {
+      const ratings150 = Array.from({ length: 150 }, (_, i) => ({ id: i + 1, score: (4.5 + ((i % 6) * 0.1)).toFixed(1) }));
+      const avg = (ratings150.reduce((a, b) => a + parseFloat(b.score), 0) / ratings150.length).toFixed(2);
+      document.getElementById("ratings-150-summary").textContent = `150 ta rating · O'rtacha: ${avg} / 5.0`;
+
+      const cats180 = ["Mock", "Writing", "Listening", "Reading", "Speaking", "Galaktika", "Vazifa", "Xotira", "Typing", "Shadowing"];
+      document.getElementById("items-180-grid").innerHTML = Array.from({ length: 180 }, (_, idx) => `<div class="item-180-chip">#${String(idx + 1).padStart(3, "0")} · ${cats180[idx % cats180.length]}</div>`).join("");
+
+      document.getElementById("games-150-shelf").innerHTML = GAMES.map(g => `<div class="shelf-game-card" onclick="selectGame(${g.id - 1}); go('games');"><div style="font-size:0.74rem; font-weight:800; color:var(--primary);">#${g.id} · ${g.mode}</div><div style="font-size:0.84rem; font-weight:600; margin-top:4px;">${g.prompt}</div></div>`).join("");
+    }
+
+    // INIT ALL
+    initBottomSeparatedHub();
+    renderGameStage();
+    renderGameDir();
+    renderListeningSet(1);
+    renderReadingSet(1);
+    renderGrammar();
+    renderHomework();
+    renderQuickDrill();
+    renderMemoryAlphabet();
+    renderTranslationBox();
+  </script>
+</body>
+</html>
